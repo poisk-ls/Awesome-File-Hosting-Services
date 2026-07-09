@@ -39,6 +39,7 @@ A curated list of file hosting services for sharing and storing files, including
 | [Subyshare.com](https://subyshare.com) | Simple sharing, reliable file storage |
 | [Rapidrar.com](https://rapidrar.com) | Quick uploads, secure file hosting |
 | [Prefiles.com](https://prefiles.com) | Easy file sharing, fast downloads |
+| [Origrid](https://origrid.io) | 50 GB files, one-click anonymous upload, clean 1-button download |
 | [Nitroflare.com](https://nitroflare.com) | High-speed downloads, premium storage |
 | [Nelion.me](https://nelion.me) | Private file hosting, secure links |
 | [Mountfile.net](https://mountfile.net) | Cloud storage, reliable file access |
