@@ -44,3 +44,4 @@ A curated list of file hosting services for sharing and storing files, including
 | [Mountfile.net](https://mountfile.net) | Cloud storage, reliable file access |
 | [Mexa.sh](https://mexa.sh) | Fast uploads, secure file sharing |
 | [Katfile.com](https://katfile.com) | Large file hosting, high speed |
+| [file.cafe](https://file.cafe) | No sign-up uploads, password protection |
