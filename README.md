@@ -44,3 +44,4 @@ A curated list of file hosting services for sharing and storing files, including
 | [Mountfile.net](https://mountfile.net) | Cloud storage, reliable file access |
 | [Mexa.sh](https://mexa.sh) | Fast uploads, secure file sharing |
 | [Katfile.com](https://katfile.com) | Large file hosting, high speed |
+| [Filz](https://filz.io/file-upload) | Free guest uploads up to 50 MB total per share; guest links expire after 72 hours |
